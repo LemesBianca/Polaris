@@ -4,19 +4,19 @@ import TurmaDetail from "@/components/TurmaDetail";
 export default function TurmaJuvenil() {
   const tecnicas = [
     {
-      titulo: "Técnica 1",
-      descricao: "Informações Informações...",
-      imagem: "/ambiente/halloween.jpg",
+      titulo: "Título 1",
+      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      imagem: "/ambiente/sentido.png",
     },
     {
-      titulo: "Técnica 2",
-      descricao: "Informações Informações...",
-      imagem: "/ambiente/porta.jpeg",
+      titulo: "Título 2",
+      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      imagem: "/ambiente/demontrandotecnica3.png",
     },
     {
-      titulo: "Técnica 3",
-      descricao: "Informações Informações...",
-      imagem: "/ambiente/quebramento.jpeg",
+      titulo: "Título 3",
+      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      imagem: "/ambiente/carolchute.png",
     },
   ];
 
@@ -25,9 +25,10 @@ export default function TurmaJuvenil() {
     <TurmaDetail
       turmaName="Turma Juvenil"
       descricao="Informações sobre a Turma Juvenil..."
-      imagemPrincipal="/ambiente/halloween.jpg"
+      imagemPrincipal="/ambiente/circulo2.png"
       tecnicas={tecnicas}
-      textoDescritivo="Texto descritivo centralizado sobre a Turma Juvenil. Aqui você pode adicionar mais informações sobre a turma, seus objetivos e atividades."
+      textoDescritivo="Texto sobre a turma Texto sobre a turma Texto sobre a turma Texto sobre a turma
+      Texto sobre a turma Texto sobre a turma Texto sobre a turma Texto sobre a turma "
       videoUrl="/videos/exemplo2.mp4"
     />
     </main>

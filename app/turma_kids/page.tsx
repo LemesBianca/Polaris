@@ -4,18 +4,18 @@ import TurmaDetail from "@/components/TurmaDetail";
 export default function TurmaKids() {
   const tecnicas = [
     {
-      titulo: "Técnica 1",
-      descricao: "Informações Informações...",
-      imagem: "/ambiente/halloween.jpg",
+      titulo: "Título 1",
+      descricao: "Informações Informações...Informações Informações...Informações Informações",
+      imagem: "/ambiente/circulo.png",
     },
     {
-      titulo: "Técnica 2",
-      descricao: "Informações Informações...",
-      imagem: "/ambiente/porta.jpeg",
+      titulo: "Título 2",
+      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      imagem: "/ambiente/kids.png",
     },
     {
-      titulo: "Técnica 3",
-      descricao: "Informações Informações...",
+      titulo: "Título 3",
+      descricao: "Informações Informações...Informações Informações...Informações Informações...",
       imagem: "/ambiente/quebramento.jpeg",
     },
   ];
@@ -24,10 +24,12 @@ export default function TurmaKids() {
     <main className="min-h-screen bg-black text-white">
     <TurmaDetail
       turmaName="Turma Kids"
-      descricao="Informações sobre a Turma Kids..."
-      imagemPrincipal="/ambiente/halloween.jpg"
+      descricao="Informações sobre a Turma Kids...Informações sobre a Turma Kids...
+      Informações sobre a Turma Kids...Informações sobre a Turma Kids..."
+      imagemPrincipal="/ambiente/criancassentadas.png"
       tecnicas={tecnicas}
-      textoDescritivo="Texto descritivo centralizado sobre a Turma Kids. Aqui você pode adicionar mais informações sobre a turma, seus objetivos e atividades."
+      textoDescritivo="Texto sobre a turma Texto sobre a turma Texto sobre a turma Texto sobre a turma
+      Texto sobre a turma Texto sobre a turma Texto sobre a turma Texto sobre a turma "
       videoUrl="/videos/exemplo1.mp4"
     />
     </main>
