@@ -4,6 +4,7 @@ import TurmaDetail from "@/components/TurmaDetail";
 export default function TurmaAdulto() {
   const tecnicas = [
     {
+      
       titulo: "Técnica 1",
       descricao: "Informações Informações...",
       imagem: "/ambiente/halloween.jpg",
