@@ -22,8 +22,8 @@ export default async function PaginaFaixa({ params }: Props) {
 
   const imagens_exemplo = [
     "/ambiente/halloween.jpg",
-    "/ambiente/Porta.jpeg",
-    "/ambiente/Quebramento.jpeg"
+    "/ambiente/porta.jpeg",
+    "/ambiente/quebramento.jpeg"
   ];
 
   return (

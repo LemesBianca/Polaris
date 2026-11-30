@@ -12,7 +12,7 @@ export default function Contato() {
           href="https://wa.me/5551992060340"
           target="_blank"
           rel="noopener noreferrer"
-          className="mb-50 px-6 py-3 border border-zinc-800 rounded-full text-zinc-300
+          className="mb-10 px-6 py-3 border border-zinc-800 rounded-full text-zinc-300
                       hover:bg-white hover:text-black transition-all duration-300"
         >
           WhatsApp

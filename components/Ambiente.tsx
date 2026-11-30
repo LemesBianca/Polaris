@@ -34,8 +34,8 @@ export default function Ambiente() {
             <Gallery
               images={[
                 "/ambiente/halloween.jpg",
-                "/ambiente/Porta.jpeg",
-                "/ambiente/Quebramento.jpeg"
+                "/ambiente/porta.jpeg",
+                "/ambiente/quebramento.jpeg"
               ]}
             />
           </div>

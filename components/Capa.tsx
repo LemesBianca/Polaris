@@ -7,7 +7,7 @@ export default function Capa() {
             <div className="flex justify-center mb-5">
                 <div className="rounded-[40px] p-4 max-w-4xl w-full flex justify-center">
                     <img
-                    src="/Polaris.png"
+                    src="/polaris.png"
                     alt="Logo"
                     className="h-60 object-contain"
                     />

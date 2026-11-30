@@ -11,12 +11,12 @@ export default function TurmaKids() {
     {
       titulo: "Técnica 2",
       descricao: "Informações Informações...",
-      imagem: "/ambiente/Porta.jpg",
+      imagem: "/ambiente/porta.jpeg",
     },
     {
       titulo: "Técnica 3",
       descricao: "Informações Informações...",
-      imagem: "/ambiente/Quebramento.jpg",
+      imagem: "/ambiente/quebramento.jpeg",
     },
   ];
 

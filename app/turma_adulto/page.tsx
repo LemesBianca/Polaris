@@ -11,12 +11,12 @@ export default function TurmaAdulto() {
     {
       titulo: "Técnica 2",
       descricao: "Informações Informações...",
-      imagem: "/ambiente/Porta.jpeg",
+      imagem: "/ambiente/porta.jpeg",
     },
     {
       titulo: "Técnica 3",
       descricao: "Informações Informações...",
-      imagem: "/ambiente/Quebramento.jpeg",
+      imagem: "/ambiente/quebramento.jpeg",
     },
   ];
 
