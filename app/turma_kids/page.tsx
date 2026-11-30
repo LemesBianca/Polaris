@@ -16,7 +16,7 @@ export default function TurmaKids() {
     {
       titulo: "Título 3",
       descricao: "Informações Informações...Informações Informações...Informações Informações...",
-      imagem: "/ambiente/quebramento.jpeg",
+      imagem: "/ambiente/quebramentole.png",
     },
   ];
 
