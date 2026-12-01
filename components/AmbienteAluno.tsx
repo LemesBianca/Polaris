@@ -37,7 +37,7 @@ export default function AmbienteAluno() {
             </div>
 
             {tecnicasAbertas && (
-              <div className="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+              <div className="mt-5 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-4">
 
                 {faixas.map((faixa) => (
                   <Link
@@ -45,7 +45,7 @@ export default function AmbienteAluno() {
                     href={`/tecnicas/${faixa.slug}`}
                     className="relative group cursor-pointer"
                   >
-                    <div className="w-full aspect-square rounded-lg
+                    <div className="w-full aspect-[3/1] rounded-lg
                     overflow-hidden flex items-center justify-center relative">
 
                       {faixa.imagem ? (

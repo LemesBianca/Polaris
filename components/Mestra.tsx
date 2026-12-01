@@ -28,12 +28,11 @@ export default function Mestra() {
             </div>
           </div>
 
-          <div className="flex justify-center min-w-0">
-            <video
-            src="/video_exemplo.mp4"
-            controls
-            muted={false}
-            className="aspect-square w-auto md:h-128 md:object-cover rounded-3xl"
+          <div className="relative aspect-square min-w-0 overflow-hidden rounded-3xl">
+            <img
+              src="/ambiente/lilian1.png"
+              alt="Mestra Lilian"
+              className="absolute inset-0 w-full h-full object-cover"
             />
           </div>
         </div>

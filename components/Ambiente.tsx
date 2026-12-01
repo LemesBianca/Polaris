@@ -33,7 +33,6 @@ export default function Ambiente() {
           <div className="order-2">
             <Gallery
               images={[
-                "/ambiente/lilian1.png",
                 "/ambiente/demontrandotecnica2.png",
                 "/ambiente/halloween.jpg",
                 "/ambiente/demontrandotecnica3.png"

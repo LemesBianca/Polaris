@@ -144,8 +144,8 @@ export default function TurmaDetail({
             href="https://wa.me/5551992060340"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-3 border border-yellow-500 text-yellow-500 rounded-full
-                      hover:bg-yellow-500 hover:text-black transition-all duration-300
+            className="px-8 py-3 border border-yellow-500 bg-yellow-500 text-black rounded-full
+                      hover:bg-yellow-400 transition-all duration-300
                       text-sm md:text-base font-semibold"
           >
             Entrar em Contato

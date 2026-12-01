@@ -24,9 +24,9 @@ export default function Turmas() {
             </p>
 
             <Link href="/turma_kids"
-              className="text-center text-yellow-500 border border-yellow-500
+              className="text-center text-black bg-yellow-500 border border-yellow-500
               mt-auto mx-auto w-fit px-2 md:px-5 py-1 md:py-2 rounded-full
-              text-[10px] md:text-base hover:scale-105 transition-all duration-300">
+              text-[10px] md:text-base hover:bg-yellow-400 hover:scale-105 transition-all duration-300">
               Saber mais
             </Link>
           </div>
@@ -38,13 +38,13 @@ export default function Turmas() {
             </h3>
 
             <p className="text-center text-zinc-500 text-[10px] md:text-base mt-3">
-              Terças e quintas, das 18h30min às 19h30min
+              Segundas e quartas, das 18h30min às 19h30min
             </p>
 
             <Link href="/turma_juvenil"
-              className="text-center text-yellow-500 border border-yellow-500
+              className="text-center text-black bg-yellow-500 border border-yellow-500
               mt-auto mx-auto w-fit px-2 md:px-5 py-1 md:py-2 rounded-full
-              text-[10px] md:text-base hover:scale-105 transition-all duration-300">
+              text-[10px] md:text-base hover:bg-yellow-400 hover:scale-105 transition-all duration-300">
               Saber mais
             </Link>
           </div>
@@ -64,9 +64,9 @@ export default function Turmas() {
             </p>
 
             <Link href="/turma_adulto"
-              className="text-center text-yellow-500 border border-yellow-500
+              className="text-center text-black bg-yellow-500 border border-yellow-500
               mt-auto mx-auto w-fit px-2 md:px-5 py-1 md:py-2 rounded-full
-              text-[10px] md:text-base hover:scale-105 transition-all duration-300">
+              text-[10px] md:text-base hover:bg-yellow-400 hover:scale-105 transition-all duration-300">
               Saber mais
             </Link>
           </div>
