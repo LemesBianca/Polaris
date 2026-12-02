@@ -1,3 +1,4 @@
+import Header from "@/components/Header";
 import Capa from "@/components/Capa";
 import Taekwondo from "@/components/Taekwondo";
 import Turmas from "@/components/Turmas";
@@ -11,6 +12,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white">
       <div className="max-w-7xl mx-auto border border-zinc-800 rounded-[40px] space-y-1">
+        <Header />
         <Capa />
         <Taekwondo />
         <Turmas />

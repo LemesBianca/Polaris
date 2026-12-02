@@ -1,8 +1,9 @@
 import Gallery from "./Gallery";
+import Reveal from "./Reveal";
 
 export default function Ambiente() {
   return (
-    <div>
+    <div id="ambiente" className="scroll-mt-20">
       <main className="bg-black text-white p-4">
         <div className="max-w-7xl mx-auto p-3 md:p-12">
           <h1 className="flex justify-center text-3xl font-bold mb-5">
@@ -10,27 +11,36 @@ export default function Ambiente() {
           </h1>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-3 md:gap-10 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
           
           <div className="space-y-3 order-1">
-            <div className="rounded-xl border p-4">
-                <p className="text-white text-xs sm:text-sm md:text-base">
+            <Reveal delay={0}>
+            <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
+            hover:border-yellow-500 transition-colors duration-300">
+                <p className="text-white text-base">
                 Informações sobre o ambiente.
                 </p>
             </div>
-            <div className="rounded-xl border p-4">
-                <p className="text-white text-xs sm:text-sm md:text-base">
+            </Reveal>
+            <Reveal delay={150}>
+            <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
+            hover:border-yellow-500 transition-colors duration-300">
+                <p className="text-white text-base">
                 Informações sobre o ambiente.
                 </p>
             </div>
-            <div className="rounded-xl border p-4">
-                <p className="text-white text-xs sm:text-sm md:text-base">
+            </Reveal>
+            <Reveal delay={300}>
+            <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
+            hover:border-yellow-500 transition-colors duration-300">
+                <p className="text-white text-base">
                 Informações sobre o ambiente.
                 </p>
             </div>
+            </Reveal>
           </div>
 
-          <div className="order-2">
+          <Reveal className="order-2 min-w-0">
             <Gallery
               images={[
                 "/ambiente/demontrandotecnica2.png",
@@ -38,7 +48,7 @@ export default function Ambiente() {
                 "/ambiente/demontrandotecnica3.png"
               ]}
             />
-          </div>
+          </Reveal>
         </div>
       </main>
     </div>
