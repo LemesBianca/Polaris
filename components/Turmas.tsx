@@ -7,7 +7,7 @@ export default function Turmas() {
     <div id="turmas" className="scroll-mt-20">
       <main className="bg-black text-white p-2 md:p-4">
         <div className="max-w-7xl mx-auto p-2 md:p-12">
-          <h1 className="flex justify-center text-2xl md:text-3xl font-bold mb-5">
+          <h1 className="flex justify-center text-2xl text-yellow-500 md:text-3xl font-bold mb-5">
             Turmas
           </h1>
         </div>

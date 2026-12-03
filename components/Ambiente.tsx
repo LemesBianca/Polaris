@@ -6,8 +6,8 @@ export default function Ambiente() {
     <div id="ambiente" className="scroll-mt-20">
       <main className="bg-black text-white p-4">
         <div className="max-w-7xl mx-auto p-3 md:p-12">
-          <h1 className="flex justify-center text-3xl font-bold mb-5">
-            Ambiente
+          <h1 className="flex justify-center text-3xl text-yellow-500 font-bold mb-5">
+            Nosso ambiente
           </h1>
         </div>
 
@@ -18,7 +18,8 @@ export default function Ambiente() {
             <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
             hover:border-yellow-500 transition-colors duration-300">
                 <p className="text-white text-base">
-                Informações sobre o ambiente.
+                O CT Polaris busca oferecer um ambiente acolhedor, seguro e divertido, 
+                onde cada aluno se sinta à vontade para aprender, experimentar e evoluir no seu próprio ritmo.
                 </p>
             </div>
             </Reveal>
@@ -26,7 +27,9 @@ export default function Ambiente() {
             <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
             hover:border-yellow-500 transition-colors duration-300">
                 <p className="text-white text-base">
-                Informações sobre o ambiente.
+                Contamos com equipamentos adequados para diferentes etapas do aprendizado, desde materiais 
+                lúdicos para atividades recreativas até escudos, raquetes e protetores utilizados nos treinos 
+                técnicos e esportivos.
                 </p>
             </div>
             </Reveal>
@@ -34,7 +37,8 @@ export default function Ambiente() {
             <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4
             hover:border-yellow-500 transition-colors duration-300">
                 <p className="text-white text-base">
-                Informações sobre o ambiente.
+                Tudo é pensado para proporcionar experiências variadas, respeitando as 
+                necessidades de cada turma e tornando o aprendizado mais completo e prazeroso.
                 </p>
             </div>
             </Reveal>

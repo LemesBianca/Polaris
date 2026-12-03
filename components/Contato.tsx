@@ -3,7 +3,7 @@ export default function Contato() {
     <div id="contato" className="scroll-mt-20">
       <main className="bg-black text-white p-4">
         <div className="max-w-7xl mx-auto p-3 md:p-12">
-          <h1 className="flex justify-center text-3xl font-bold mb-5">
+          <h1 className="flex justify-center text-3xl text-yellow-500 font-bold mb-5">
             Contato
           </h1>
         </div>
