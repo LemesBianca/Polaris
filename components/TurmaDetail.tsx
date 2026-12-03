@@ -31,7 +31,7 @@ export default function TurmaDetail({
 
         {/* Título */}
         <div className="max-w-7xl mx-auto p-3 md:p-12">
-          <h1 className="flex justify-center text-3xl font-bold mb-10">
+          <h1 className="flex justify-center text-3xl text-yellow-500 font-bold mb-10">
             {turmaName}
           </h1>
         </div>
@@ -80,7 +80,7 @@ export default function TurmaDetail({
                     />
                   </div>
                   <div className="rounded-xl border border-zinc-700 p-6">
-                    <h3 className="text-white text-lg md:text-xl font-bold mb-3">
+                    <h3 className="text-white text-lg md:text-xl text-yellow-500 font-bold mb-3">
                       {tecnica.titulo}
                     </h3>
                     <p className="text-white text-sm md:text-base">
@@ -91,7 +91,7 @@ export default function TurmaDetail({
               ) : (
                 <>
                   <div className="rounded-xl border border-zinc-700 p-6">
-                    <h3 className="text-white text-lg md:text-xl font-bold mb-3">
+                    <h3 className="text-white text-lg md:text-xl text-yellow-500 font-bold mb-3">
                       {tecnica.titulo}
                     </h3>
                     <p className="text-white text-sm md:text-base">

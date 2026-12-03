@@ -4,19 +4,29 @@ import TurmaDetail from "@/components/TurmaDetail";
 export default function TurmaJuvenil() {
   const tecnicas = [
     {
-      titulo: "Título 1",
-      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      titulo: "Desenvolvimento físico e técnico",
+      descricao: "Treinos com desafios progressivos para desenvolver força, resistência, velocidade, agilidade e aprimorar as técnicas do Taekwondo.",
       imagem: "/ambiente/sentido.png",
     },
     {
-      titulo: "Título 2",
-      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      titulo: "Superação de desafios",
+      descricao: "Atividades que estimulam os alunos a sair da zona de conforto, testar suas habilidades e reconhecer seu próprio potencial.",
       imagem: "/ambiente/demontrandotecnica3.png",
     },
     {
-      titulo: "Título 3",
-      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      titulo: "Paciência e respeito ao processo",
+      descricao: "Trabalhamos a compreensão de que cada conquista exige tempo, dedicação e aprendizado, respeitando o ritmo individual de evolução.",
       imagem: "/ambiente/carolchute.png",
+    },
+    {
+      titulo: "Confiança e autocontrole",
+      descricao: "Estimulamos a autoconfiança, o controle emocional e a capacidade de lidar com erros, frustrações e novas experiências.",
+      imagem: "/ambiente/sentido.png",
+    },
+    {
+      titulo: "Amizade e pertencimento",
+      descricao: "O treino também é um espaço de convivência, troca e construção de vínculos, onde cada aluno encontra seu lugar e cresce junto com o grupo.",
+      imagem: "/ambiente/demontrandotecnica3.png",
     },
   ];
 

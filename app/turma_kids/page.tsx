@@ -4,19 +4,29 @@ import TurmaDetail from "@/components/TurmaDetail";
 export default function TurmaKids() {
   const tecnicas = [
     {
-      titulo: "Título 1",
-      descricao: "Informações Informações...Informações Informações...Informações Informações",
+      titulo: "Aprendizado do Taekwondo",
+      descricao: "As crianças aprendem todo o currículo técnico das graduações, desenvolvendo gradualmente as habilidades necessárias para cada faixa.",
       imagem: "/ambiente/circulo.png",
     },
     {
-      titulo: "Título 2",
-      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      titulo: "Coordenação e motricidade",
+      descricao: "Por meio de brincadeiras, circuitos e atividades lúdicas, trabalhamos equilíbrio, agilidade, lateralidade e coordenação motora.",
       imagem: "/ambiente/kids.png",
     },
     {
-      titulo: "Título 3",
-      descricao: "Informações Informações...Informações Informações...Informações Informações...",
+      titulo: "Disciplina e respeito",
+      descricao: "Aprendem a respeitar colegas, professores, regras e os momentos de cada atividade, desenvolvendo responsabilidade e convivência.",
       imagem: "/ambiente/quebramentole.png",
+    },
+    {
+      titulo: "Confiança e autonomia",
+      descricao: "Cada conquista é valorizada, incentivando as crianças a experimentarem, superarem desafios e acreditarem em suas próprias capacidades.",
+      imagem: "/ambiente/circulo.png",
+    },
+    {
+      titulo: "Diversão e socialização",
+      descricao: "O treino também é um espaço para brincar, fazer amizades e aprender em grupo, tornando o Taekwondo uma experiência prazerosa.",
+      imagem: "/ambiente/kids.png",
     },
   ];
 
